@@ -1,0 +1,51 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# Credentials and secrets (should never be committed)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+credentials
+secrets
+secrets.*
+
+# Backup files
+*.backup
+*.bak
+*.old
+.dotfiles_backup/
+
+# Yazi flavors (installed via install.sh)
+.config/yazi/flavors/
+
+# Git submodules issues
+*.git/
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Zsh compiled files
+*.zwc
+.zcompdump*
