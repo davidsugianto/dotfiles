@@ -1,0 +1,19 @@
+# Bat configuration file
+
+# Theme (matches .zshrc BAT_THEME setting)
+--theme="tokyonight_night"
+
+# Style options
+--style="numbers,changes,header"
+
+# Enable italic text
+--italic-text=always
+
+# Show line numbers
+--number=1
+
+# Tab width
+--tabs=2
+
+# Wrap text
+--wrap=auto
